@@ -4,6 +4,8 @@ Full-stack developer in Bengaluru. I build apps, explore ideas, and learn by mak
 
 Interested in web applications, AI, and security.
 
-Python · TypeScript · JavaScript · React · Next.js · FastAPI
+`Python` `TypeScript` `JavaScript` `React` `Next.js` `FastAPI`
 
-[Portfolio](https://aadvik1864.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/aadvik-raj-0521912a8/)
+---
+
+[Portfolio ↗](https://aadvik1864.vercel.app/) · [LinkedIn ↗](https://www.linkedin.com/in/aadvik-raj-0521912a8/)
